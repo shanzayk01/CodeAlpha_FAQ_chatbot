@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Wayfarer Travel Desk customer support chatbot.">
+  <title>Wayfarer Travel Desk | Customer Support</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/">Wayfarer Travel Desk</a>
+      <button class="start-over-button" id="start-over" type="button">Start over</button>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <section class="intro" aria-labelledby="page-title">
+      <h1 id="page-title">How can we help?</h1>
+      <p>Ask us anything about your trip or travel plans.</p>
+    </section>
+
+    <section class="quick-help" aria-label="Suggested questions">
+      <div class="suggestion-list" id="suggestions">
+        <button type="button" data-question="How much baggage can I take?">Baggage</button>
+        <button type="button" data-question="Can I change my flight?">Change a flight</button>
+        <button type="button" data-question="Can you guarantee my visa?">Visa help</button>
+        <button type="button" data-question="How do flight refunds work?">Refunds</button>
+      </div>
+    </section>
+
+    <section class="chat-panel" aria-labelledby="chat-title">
+      <div class="chat-heading">
+        <h2 id="chat-title">Travel support</h2>
+      </div>
+
+      <div class="messages" id="messages" role="log" aria-live="polite" aria-relevant="additions">
+        <article class="message support-message">
+          <div class="message-label">Wayfarer Travel Desk</div>
+          <div class="message-bubble">Hi. What can I help you with today?</div>
+        </article>
+      </div>
+
+      <div class="typing" id="typing" hidden aria-live="polite">
+        <span></span><span></span><span></span><em>Replying</em>
+      </div>
+
+      <form class="composer" id="chat-form">
+        <label class="sr-only" for="message-input">Type your question</label>
+        <textarea id="message-input" rows="1" maxlength="900" placeholder="Type your question…" autocomplete="off"></textarea>
+        <button class="send-button" id="send-button" type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="/script.js" defer></script>
+</body>
+</html>

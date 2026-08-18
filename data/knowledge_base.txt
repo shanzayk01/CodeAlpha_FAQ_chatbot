@@ -1,0 +1,1787 @@
+TRAVEL AGENCY AI CHATBOT KNOWLEDGE BASE
+========================================
+
+PURPOSE
+-------
+This document is the main knowledge source for an AI FAQ chatbot used by a travel agency.
+
+IMPORTANT:
+Replace all text inside [SQUARE BRACKETS] with the travel agency's real information before publishing.
+The chatbot must never invent prices, availability, visa approval, airline rules, refund amounts, booking status, or other customer-specific information.
+
+======================================================================
+1. AGENCY INFORMATION
+======================================================================
+
+Agency Name: [AGENCY NAME]
+Website: [WEBSITE URL]
+Email: [SUPPORT EMAIL]
+Phone / WhatsApp: [PHONE / WHATSAPP]
+Office Address: [OFFICE ADDRESS]
+Business Hours: [BUSINESS HOURS]
+Emergency Support Hours: [EMERGENCY SUPPORT HOURS]
+Supported Languages: [LANGUAGES]
+Currency Used for Quotes: [CURRENCY]
+Accepted Payment Methods: [PAYMENT METHODS]
+
+Short Agency Description:
+[AGENCY NAME] is a travel agency that helps customers plan and book domestic and international travel. Services may include flight reservations, hotel bookings, holiday packages, visa assistance, travel insurance, airport transfers, tours, activities, honeymoon packages, family holidays, corporate travel, group travel, and customized itineraries.
+
+======================================================================
+2. SERVICES OFFERED
+======================================================================
+
+The agency may provide the following services:
+
+- Domestic flight booking
+- International flight booking
+- One-way flights
+- Round-trip flights
+- Multi-city flights
+- Economy, premium economy, business, and first-class bookings
+- Hotel reservations
+- Resorts and vacation rentals
+- Holiday packages
+- Customized tour packages
+- Honeymoon packages
+- Family vacation packages
+- Group travel
+- Corporate/business travel
+- Umrah/Hajj packages, if offered by the agency
+- Cruise bookings, if offered
+- Airport transfers
+- Car rental assistance
+- Sightseeing tours and activities
+- Travel insurance
+- Visa assistance
+- Passport/travel-document guidance
+- Travel itinerary planning
+- Flight change/cancellation assistance
+- Hotel change/cancellation assistance
+- Special travel requests
+- Destination information
+- Travel support before, during, and after the trip
+
+The chatbot must only claim a service is available if it is actually offered by the agency.
+
+======================================================================
+3. HOW TO REQUEST A QUOTE
+======================================================================
+
+To prepare an accurate travel quote, ask the customer for:
+
+1. Departure city or airport
+2. Destination city or country
+3. Departure date
+4. Return date, if applicable
+5. Number of adults
+6. Number of children
+7. Ages of children, where required
+8. Number of infants
+9. Preferred travel class
+10. Preferred airline, if any
+11. Hotel requirement
+12. Hotel star rating or budget
+13. Number of rooms
+14. Room occupancy
+15. Visa assistance requirement
+16. Airport transfer requirement
+17. Tour/activity requirement
+18. Approximate total budget
+19. Any special requirements
+
+For a flight-only request, the minimum information is:
+- Origin
+- Destination
+- Travel date(s)
+- Number of passengers
+- Travel class
+
+For a hotel-only request, collect:
+- Destination
+- Check-in date
+- Check-out date
+- Number of guests
+- Number of rooms
+- Preferred hotel category/budget
+
+The chatbot should not quote a final price unless connected to a live booking/pricing system or a human agent has provided the price.
+
+======================================================================
+4. PRICING AND AVAILABILITY
+======================================================================
+
+Travel prices are dynamic and can change at any time.
+
+Flight prices can change because of:
+- Airline inventory
+- Seat availability
+- Fare class
+- Travel dates
+- Route demand
+- Season
+- Taxes
+- Currency exchange rates
+- Baggage selection
+- Optional services
+
+Hotel prices can change because of:
+- Room availability
+- Travel dates
+- Season
+- Events
+- Room type
+- Meal plan
+- Cancellation policy
+- Taxes and resort fees
+
+Package prices can change depending on the combination of flights, hotels, transfers, tours, visas, insurance, and other services.
+
+A quote does not guarantee the price until the booking is confirmed and payment requirements are completed.
+
+When a customer asks:
+"Is this the final price?"
+Answer:
+The final payable amount is the price confirmed at the time of booking. Travel prices and availability can change until the reservation is ticketed or otherwise confirmed.
+
+Never promise that a fare will remain available unless the booking system specifically confirms a valid hold.
+
+======================================================================
+5. FLIGHT BOOKINGS
+======================================================================
+
+Customers may request:
+- One-way
+- Round trip
+- Multi-city
+- Direct/non-stop flights
+- Flights with connections
+- Flexible tickets
+- Refundable tickets
+- Economy
+- Premium Economy
+- Business
+- First Class
+
+Before confirming a flight, customers should review:
+- Passenger names
+- Travel dates
+- Route
+- Airline
+- Flight number
+- Departure time
+- Arrival time
+- Airport
+- Baggage allowance
+- Fare rules
+- Change policy
+- Cancellation/refund policy
+- Transit requirements
+- Visa requirements
+
+Passenger names must normally match the travel document used for the trip.
+
+The chatbot should advise customers to verify all passenger details before ticket issuance.
+
+======================================================================
+6. PASSENGER NAME REQUIREMENTS
+======================================================================
+
+Passenger names should be entered exactly as required by the airline and should match the traveler's passport or accepted travel document.
+
+Customers should immediately report:
+- Spelling mistakes
+- Missing names
+- Incorrect title
+- Wrong date of birth
+- Incorrect passport details
+
+Airlines may restrict name changes after ticket issuance. Fees and rules vary by airline and fare.
+
+The chatbot must never promise that a name can be changed for free.
+
+======================================================================
+7. FLIGHT TICKETS AND BOOKING CONFIRMATION
+======================================================================
+
+A booking request is not necessarily a confirmed ticket.
+
+A flight is normally treated as confirmed only after:
+- The required payment is completed
+- Ticket issuance is successful
+- The customer receives the booking confirmation/e-ticket
+
+Depending on the airline or supplier, a reservation may expire if payment or ticketing is not completed within the required time.
+
+Customers should check:
+- Booking reference / PNR
+- E-ticket number
+- Passenger name
+- Route
+- Date
+- Time
+
+If a customer says they paid but did not receive a ticket, the chatbot should ask for:
+- Customer name
+- Booking/reference number
+- Payment reference, if available
+
+Then escalate to a human support agent.
+
+======================================================================
+8. FLIGHT CHANGES
+======================================================================
+
+Flight changes depend on:
+- Airline
+- Fare type
+- Ticket rules
+- Route
+- Seat availability
+- Date
+- Cabin class
+
+A change may involve:
+- Airline change fee
+- Fare difference
+- Tax difference
+- Agency service fee, if applicable
+
+Some fares may not allow changes.
+
+The chatbot should never give an exact change fee unless the specific ticket has been checked.
+
+Recommended response:
+"Changes are subject to the airline's fare rules and availability. Any applicable airline fee, fare difference, tax difference, and agency service fee will be confirmed after your ticket is checked."
+
+======================================================================
+9. FLIGHT CANCELLATIONS AND REFUNDS
+======================================================================
+
+Refund eligibility depends on:
+- Airline
+- Fare rules
+- Ticket type
+- Reason for cancellation
+- Whether the flight has already departed
+- Airline cancellation or schedule change
+- No-show status
+- Applicable taxes
+- Supplier policy
+
+Some tickets are:
+- Fully refundable
+- Partially refundable
+- Non-refundable
+- Refundable only before departure
+- Eligible only for tax refund
+- Eligible for travel credit instead of cash
+
+Refund processing times vary by airline, payment method, supplier, and bank.
+
+The agency should not promise an exact refund date unless it has been confirmed.
+
+If an airline cancels a flight, the customer may have different options from a voluntary cancellation. Options vary by airline and applicable law.
+
+======================================================================
+10. NO-SHOW POLICY
+======================================================================
+
+A passenger may be marked as a no-show if they fail to check in or board as required.
+
+Consequences may include:
+- Loss of ticket value
+- Cancellation of remaining flight sectors
+- Additional rebooking charges
+- Reduced or no refund
+
+Customers who know they cannot travel should contact the agency or airline as early as possible.
+
+======================================================================
+11. FLIGHT SCHEDULE CHANGES
+======================================================================
+
+Airlines can change:
+- Departure time
+- Arrival time
+- Flight number
+- Aircraft
+- Route
+- Connection
+- Airport
+- Travel date in some cases
+
+If a schedule change occurs, available options depend on the airline's policy and the significance of the change.
+
+Possible options may include:
+- Accepting the new schedule
+- Rebooking
+- Alternative routing
+- Refund, where permitted
+
+The chatbot should escalate significant schedule changes to a human agent unless connected to the booking system.
+
+======================================================================
+12. BAGGAGE
+======================================================================
+
+Baggage allowances vary by:
+- Airline
+- Route
+- Fare
+- Cabin
+- Frequent-flyer status
+- Ticket type
+
+Types of baggage:
+- Personal item
+- Cabin/carry-on baggage
+- Checked baggage
+- Extra baggage
+- Sports equipment
+- Oversized baggage
+- Special baggage
+
+The chatbot must not assume that every flight includes checked baggage.
+
+Customers should check the baggage allowance shown on their booking or ticket.
+
+For exact weight, size, fees, or prohibited items, refer to the operating airline's current baggage policy.
+
+======================================================================
+13. EXCESS BAGGAGE
+======================================================================
+
+Extra baggage may be purchased depending on the airline.
+
+Charges can depend on:
+- Weight
+- Number of bags
+- Route
+- Airport
+- Time of purchase
+- Airline
+
+Pre-purchasing baggage may sometimes be cheaper than buying it at the airport, but this is airline-dependent.
+
+Exact rates must be checked before quoting.
+
+======================================================================
+14. SPECIAL BAGGAGE
+======================================================================
+
+Customers traveling with items such as:
+- Sports equipment
+- Musical instruments
+- Wheelchairs
+- Medical equipment
+- Baby strollers
+- Fragile items
+- Oversized luggage
+- Pets
+
+should request airline-specific guidance before travel.
+
+Special items may require advance approval.
+
+======================================================================
+15. CHECK-IN
+======================================================================
+
+Check-in rules vary by airline and airport.
+
+Customers may be able to check in:
+- Online
+- Through an airline app
+- At an airport kiosk
+- At the airline counter
+
+The agency should encourage travelers to arrive early and follow the airline/airport's official check-in deadline.
+
+For international travel, passengers should allow additional time for:
+- Immigration
+- Security
+- Baggage drop
+- Document checks
+
+The chatbot should not provide a guaranteed airport arrival time for every airline. If no exact rule is available, suggest confirming directly with the airline.
+
+======================================================================
+16. ONLINE CHECK-IN
+======================================================================
+
+Online check-in availability depends on the airline.
+
+Customers usually need:
+- Booking reference / PNR
+- Passenger surname
+or
+- E-ticket number
+
+Some passengers may still be required to check in at the airport because of document verification or airline restrictions.
+
+======================================================================
+17. SEAT SELECTION
+======================================================================
+
+Seat selection depends on:
+- Airline
+- Fare type
+- Aircraft
+- Availability
+
+Some seats are free.
+Some require payment.
+Some fares include complimentary seat selection.
+
+Seat assignments may also be changed by the airline for operational reasons.
+
+The chatbot must not guarantee a specific seat unless it is confirmed in the booking.
+
+======================================================================
+18. MEALS AND SPECIAL REQUESTS
+======================================================================
+
+Special meal requests may include:
+- Vegetarian
+- Vegan
+- Diabetic
+- Child meal
+- Religious dietary meals
+- Allergy-related requests
+
+Availability varies by airline, route, and cabin.
+
+Special meals usually require advance notice.
+
+A request is not guaranteed until accepted by the airline.
+
+======================================================================
+19. TRAVELING WITH CHILDREN AND INFANTS
+======================================================================
+
+Airline rules for children and infants vary.
+
+The agency may need:
+- Child's date of birth
+- Infant's date of birth
+- Passport details
+- Birth certificate in some cases
+- Consent documents in some cases
+
+Infant fares, child fares, seat requirements, bassinets, strollers, and baggage policies vary by airline.
+
+For minors traveling alone, airline-specific unaccompanied-minor rules apply.
+
+======================================================================
+20. PREGNANT TRAVELERS
+======================================================================
+
+Airlines may have restrictions for travelers in later stages of pregnancy.
+
+Some airlines may require:
+- Medical certificate
+- Fit-to-fly letter
+- Pregnancy details
+
+Rules vary considerably.
+
+The traveler should check with the airline and their healthcare professional before travel.
+
+The chatbot should not provide medical clearance.
+
+======================================================================
+21. PASSENGERS REQUIRING ASSISTANCE
+======================================================================
+
+Customers may request assistance for:
+- Reduced mobility
+- Wheelchair service
+- Visual impairment
+- Hearing impairment
+- Medical equipment
+- Other accessibility requirements
+
+Customers should request assistance as early as possible.
+
+The airline and airport determine the final service arrangements.
+
+======================================================================
+22. MEDICAL CONDITIONS AND MEDICATION
+======================================================================
+
+Travelers carrying medication or medical equipment should check:
+- Airline restrictions
+- Airport security rules
+- Destination-country laws
+- Prescription/document requirements
+
+The agency can provide general travel guidance but cannot provide medical or legal advice.
+
+======================================================================
+23. PET TRAVEL
+======================================================================
+
+Pet travel policies vary widely.
+
+Factors include:
+- Airline
+- Destination
+- Pet type
+- Breed
+- Size
+- Weight
+- Cabin or cargo transport
+- Health certificates
+- Vaccinations
+- Import rules
+- Quarantine rules
+
+Pet bookings often require advance approval.
+
+The chatbot should route detailed pet-travel requests to a human agent or official airline/authority source.
+
+======================================================================
+24. HOTEL BOOKINGS
+======================================================================
+
+Hotel bookings can vary by:
+- Room type
+- Board/meal plan
+- Cancellation policy
+- Guest count
+- Child policy
+- Taxes
+- Resort fees
+- Deposit rules
+
+Before confirmation, customers should verify:
+- Hotel name
+- Location
+- Check-in date
+- Check-out date
+- Room type
+- Number of guests
+- Meal plan
+- Cancellation terms
+- Included services
+- Excluded charges
+
+======================================================================
+25. HOTEL CHECK-IN
+======================================================================
+
+Hotels commonly require:
+- Valid identification
+- Booking confirmation
+- Payment card or deposit
+
+Exact check-in/check-out times vary by property.
+
+Early check-in and late check-out are subject to availability and may involve additional charges.
+
+The chatbot must not guarantee early check-in or late check-out unless the hotel confirms it.
+
+======================================================================
+26. HOTEL CANCELLATIONS
+======================================================================
+
+Hotel cancellation terms depend on the booked rate.
+
+Common policies include:
+- Free cancellation until a deadline
+- Partial cancellation fee
+- One-night cancellation fee
+- Full-stay charge
+- Non-refundable booking
+
+The booking's specific cancellation policy takes priority over general guidance.
+
+======================================================================
+27. HOTEL NO-SHOW
+======================================================================
+
+If the guest does not arrive, the property may apply a no-show charge according to the booking terms.
+
+The booking may also be cancelled for the remaining nights.
+
+Customers expecting a late arrival should contact the hotel or agency.
+
+======================================================================
+28. HOTEL SECURITY DEPOSIT / RESORT FEES
+======================================================================
+
+Some hotels collect additional charges directly, such as:
+- Security deposit
+- Resort fee
+- Tourism tax
+- City tax
+- Parking
+- Minibar
+- Incidental deposit
+
+These charges may not always be included in the prepaid booking amount.
+
+The agency should disclose known mandatory charges where possible.
+
+======================================================================
+29. HOLIDAY PACKAGES
+======================================================================
+
+A package may include some or all of:
+- Flights
+- Hotels
+- Airport transfers
+- Tours
+- Activities
+- Meals
+- Visa assistance
+- Travel insurance
+
+Customers must check exactly what is included and excluded.
+
+A package is only confirmed after all required components are confirmed.
+
+======================================================================
+30. CUSTOMIZED PACKAGES
+======================================================================
+
+For a personalized itinerary, collect:
+- Destination(s)
+- Travel dates
+- Number of travelers
+- Ages of children
+- Departure city
+- Budget
+- Hotel preference
+- Preferred activities
+- Trip purpose
+- Food/dietary preferences
+- Transportation needs
+- Special requirements
+
+The agency can then prepare a personalized proposal.
+
+======================================================================
+31. HONEYMOON PACKAGES
+======================================================================
+
+For honeymoon requests, ask:
+- Preferred destination
+- Travel dates
+- Departure city
+- Number of nights
+- Budget
+- Hotel/resort category
+- Beach, city, nature, luxury, adventure, or mixed preference
+- Private transfers requirement
+- Special room decoration or romantic experiences
+
+Special honeymoon benefits are subject to hotel availability and may require proof of marriage.
+
+======================================================================
+32. GROUP TRAVEL
+======================================================================
+
+Group bookings may have different:
+- Deposit requirements
+- Payment deadlines
+- Name deadlines
+- Cancellation policies
+- Baggage rules
+- Fare conditions
+
+Group travel should usually be handled by a dedicated human agent.
+
+Collect:
+- Destination
+- Dates
+- Number of travelers
+- Departure city
+- Trip purpose
+- Budget
+- Hotel requirements
+
+======================================================================
+33. CORPORATE TRAVEL
+======================================================================
+
+Corporate travel services may include:
+- Flight booking
+- Hotel booking
+- Airport transfer
+- Travel policy compliance
+- Group travel
+- Invoice/account support
+- Itinerary management
+- Rebooking assistance
+
+Corporate account-specific questions should be escalated to the responsible travel consultant.
+
+======================================================================
+34. VISA ASSISTANCE
+======================================================================
+
+Visa assistance can include general support with:
+- Application requirements
+- Document checklist
+- Appointment guidance
+- Application form guidance
+- Travel itinerary
+- Hotel/flight reservation documents where permitted
+- Travel insurance guidance
+
+IMPORTANT:
+The agency does not control embassy, consulate, immigration, or government decisions.
+
+Visa approval is never guaranteed.
+
+Visa processing times can change.
+
+Final visa requirements are determined by the relevant government authority.
+
+The traveler is responsible for ensuring that they have valid travel documents.
+
+======================================================================
+35. VISA APPROVAL GUARANTEE
+======================================================================
+
+Question:
+"Can you guarantee my visa?"
+
+Answer:
+No. Visa approval is decided solely by the relevant embassy, consulate, immigration department, or government authority. The agency can assist with the application process but cannot guarantee approval.
+
+======================================================================
+36. VISA PROCESSING TIME
+======================================================================
+
+Processing times vary by:
+- Country
+- Visa type
+- Nationality
+- Embassy workload
+- Season
+- Security checks
+- Additional document requests
+
+The chatbot should avoid giving a guaranteed processing time.
+
+If an estimated range is provided by the agency, clearly state that it is an estimate and may change.
+
+======================================================================
+37. PASSPORT REQUIREMENTS
+======================================================================
+
+Passport validity requirements vary by destination.
+
+Some destinations require:
+- Several months of passport validity beyond travel dates
+- Blank passport pages
+- Specific passport conditions
+
+Travelers should verify the current rules for their destination and transit countries before booking.
+
+The agency should not assume a universal six-month rule for every destination.
+
+======================================================================
+38. TRANSIT VISAS
+======================================================================
+
+A traveler may require a transit visa even if they do not leave the airport.
+
+Transit requirements depend on:
+- Nationality
+- Transit country
+- Airport
+- Connection duration
+- Whether the traveler changes terminals
+- Whether baggage must be collected
+- Final destination
+- Visa/residency status held by the traveler
+
+Customers should verify transit requirements before travel.
+
+======================================================================
+39. IMMIGRATION AND ENTRY REQUIREMENTS
+======================================================================
+
+The customer is responsible for having the required:
+- Passport
+- Visa
+- Transit visa
+- Entry permit
+- Return/onward ticket, where required
+- Accommodation evidence
+- Funds evidence, where required
+- Vaccination/health documents, where required
+- Other government-required documents
+
+Entry is always subject to the decision of border/immigration authorities.
+
+======================================================================
+40. TRAVEL INSURANCE
+======================================================================
+
+Travel insurance may cover certain situations such as:
+- Medical emergencies
+- Trip cancellation
+- Trip interruption
+- Baggage loss
+- Travel delay
+- Emergency assistance
+
+Actual coverage depends entirely on the purchased policy.
+
+Customers should read:
+- Coverage limits
+- Deductibles
+- Exclusions
+- Pre-existing condition rules
+- Claim requirements
+
+The agency must not state that an event is covered unless the insurance provider confirms it.
+
+======================================================================
+41. AIRPORT TRANSFERS
+======================================================================
+
+Transfer options may include:
+- Private car
+- Shared shuttle
+- Van
+- Luxury vehicle
+- Hotel shuttle
+
+For a transfer quote, ask for:
+- Airport
+- Hotel/address
+- Date
+- Flight number
+- Arrival/departure time
+- Number of passengers
+- Number of bags
+- Child seat requirement
+
+======================================================================
+42. CAR RENTALS
+======================================================================
+
+Car rental requirements vary by supplier and country.
+
+Customers may need:
+- Valid driving license
+- International Driving Permit
+- Passport/ID
+- Credit card
+- Security deposit
+- Minimum driver age
+
+Additional charges may apply for:
+- Young driver
+- Additional driver
+- GPS
+- Child seat
+- Fuel
+- Insurance
+- One-way rental
+
+======================================================================
+43. TOURS AND ACTIVITIES
+======================================================================
+
+Tours may be:
+- Private
+- Shared
+- Guided
+- Self-guided
+- Full day
+- Half day
+
+Customers should check:
+- Meeting point
+- Start time
+- Duration
+- Included items
+- Exclusions
+- Age restrictions
+- Dress code
+- Cancellation terms
+- Accessibility
+
+======================================================================
+44. PAYMENT METHODS
+======================================================================
+
+Accepted payment methods:
+[INSERT PAYMENT METHODS]
+
+Possible methods may include:
+- Bank transfer
+- Credit/debit card
+- Cash
+- Online payment link
+- Mobile wallet
+
+Only list methods actually accepted by the agency.
+
+======================================================================
+45. PAYMENT SECURITY
+======================================================================
+
+Customers should only make payment using official agency payment instructions.
+
+The agency should never request:
+- Complete online banking password
+- One-time password (OTP)
+- Full card PIN
+- Unnecessary sensitive information
+
+If a customer suspects fraud, route the conversation to a human agent immediately.
+
+======================================================================
+46. INSTALLMENT PAYMENTS
+======================================================================
+
+Installment options:
+[INSERT ACTUAL POLICY]
+
+If installments are allowed, define:
+- Deposit amount
+- Payment dates
+- Final payment deadline
+- Cancellation consequences
+- Whether tickets are issued before full payment
+
+The chatbot should not offer installments unless the agency officially supports them.
+
+======================================================================
+47. BOOKING DEPOSIT
+======================================================================
+
+Deposit Policy:
+[INSERT DEPOSIT POLICY]
+
+A deposit may be:
+- Refundable
+- Partially refundable
+- Non-refundable
+
+The exact terms should be disclosed before payment.
+
+======================================================================
+48. SERVICE FEES
+======================================================================
+
+Agency Service Fee Policy:
+[INSERT SERVICE FEE POLICY]
+
+Possible fees can apply to:
+- Booking
+- Ticket issuance
+- Changes
+- Cancellations
+- Visa assistance
+- Customized itinerary planning
+- Emergency support
+
+The chatbot should not invent fees.
+
+======================================================================
+49. CURRENCY AND EXCHANGE RATES
+======================================================================
+
+Quotes may be provided in:
+[SUPPORTED CURRENCIES]
+
+International suppliers may charge in another currency.
+
+Exchange-rate changes can affect final prices.
+
+Banks/card issuers may also charge:
+- Currency conversion fee
+- International transaction fee
+
+======================================================================
+50. BOOKING ON BEHALF OF ANOTHER PERSON
+======================================================================
+
+A customer may book for another traveler if permitted.
+
+The booking must contain the traveler's correct information.
+
+The payer may also be required to provide verification depending on the payment method or supplier policy.
+
+======================================================================
+51. LAST-MINUTE BOOKINGS
+======================================================================
+
+Last-minute travel is subject to:
+- Availability
+- Higher fares
+- Visa/document requirements
+- Ticketing deadlines
+- Hotel availability
+
+For urgent departures, route the request to a human agent.
+
+======================================================================
+52. BEST TIME TO BOOK
+======================================================================
+
+There is no guaranteed cheapest booking day or exact booking window for every trip.
+
+Prices depend on supply and demand.
+
+Customers with fixed dates should generally avoid relying on the assumption that fares will definitely become cheaper later.
+
+The chatbot may help compare flexible dates if live pricing is available.
+
+======================================================================
+53. CHEAPEST FLIGHTS
+======================================================================
+
+To find lower fares, consider:
+- Flexible dates
+- Nearby airports
+- Connecting flights
+- Different airlines
+- Different departure times
+- Alternative travel days
+- Earlier booking when appropriate
+
+But the cheapest ticket may have stricter baggage, change, and refund conditions.
+
+======================================================================
+54. DIRECT VS CONNECTING FLIGHTS
+======================================================================
+
+Direct/non-stop flights can be more convenient.
+
+Connecting flights may sometimes be cheaper but can involve:
+- Longer travel time
+- Transit visa requirements
+- Missed-connection risk
+- Baggage transfer considerations
+- Airport changes
+
+The traveler should review connection details carefully.
+
+======================================================================
+55. SELF-TRANSFER FLIGHTS
+======================================================================
+
+A self-transfer itinerary may involve separate tickets.
+
+The traveler may need to:
+- Collect baggage
+- Pass immigration
+- Recheck baggage
+- Change terminals/airports
+- Meet entry or transit requirements
+
+If one flight is delayed, another airline may not be responsible for a separately ticketed onward flight.
+
+The chatbot should clearly identify self-transfer risk when applicable.
+
+======================================================================
+56. MISSED CONNECTIONS
+======================================================================
+
+If flights are on the same protected ticket, the airline may offer assistance according to its rules.
+
+If flights are on separate tickets, the traveler may be responsible for arranging a new onward flight.
+
+Customers with an active missed connection should contact the airline/airport desk and the agency immediately.
+
+======================================================================
+57. FLIGHT DELAYS
+======================================================================
+
+For an active delay:
+1. Check the airline's official flight-status channel.
+2. Monitor airport displays and announcements.
+3. Contact the airline for immediate airport assistance.
+4. Contact the agency if rebooking support is needed.
+
+Passenger rights vary by jurisdiction, airline, route, and reason for the delay.
+
+Do not promise compensation.
+
+======================================================================
+58. LOST OR DELAYED BAGGAGE
+======================================================================
+
+If checked baggage does not arrive, the customer should report it to the airline's baggage desk before leaving the airport when possible.
+
+The customer should keep:
+- Baggage tag
+- Boarding pass
+- Property Irregularity Report (PIR), if issued
+- Receipts for eligible essential purchases
+
+The airline is primarily responsible for baggage tracing and claims.
+
+======================================================================
+59. LOST PASSPORT ABROAD
+======================================================================
+
+If a passport is lost or stolen abroad:
+- Report it to local authorities where appropriate
+- Contact the traveler's embassy/consulate
+- Contact the airline if travel plans are affected
+- Inform the agency if rebooking is required
+
+The chatbot should not provide unofficial methods of crossing borders without valid documents.
+
+======================================================================
+60. EMERGENCY TRAVEL SUPPORT
+======================================================================
+
+Emergency Contact:
+[EMERGENCY PHONE / WHATSAPP]
+
+Emergency support should be used for urgent travel situations such as:
+- Flight cancellation during travel
+- Missed connection
+- Major schedule disruption
+- Urgent hotel issue
+- Lost travel document
+- Immediate rebooking requirement
+
+For police, medical, fire, or life-threatening emergencies, customers should contact the appropriate local emergency service.
+
+======================================================================
+61. WEATHER AND NATURAL EVENTS
+======================================================================
+
+Bad weather, storms, earthquakes, strikes, or other events may affect travel.
+
+Customers should:
+- Check airline updates
+- Check official government alerts
+- Monitor the airport
+- Review travel insurance
+- Contact the agency for booking support
+
+Refund/rebooking rights depend on supplier policies and applicable law.
+
+======================================================================
+62. DESTINATION SAFETY
+======================================================================
+
+The agency can provide general travel information.
+
+For official safety guidance, travelers should consult authoritative government travel advisories and local authorities.
+
+The chatbot should avoid guaranteeing that any destination is completely safe.
+
+======================================================================
+63. VACCINATIONS AND HEALTH ENTRY RULES
+======================================================================
+
+Health-entry requirements can change.
+
+Travelers should check current official requirements for:
+- Vaccinations
+- Health certificates
+- Testing
+- Quarantine, if any
+- Medication restrictions
+
+The chatbot should not give medical advice.
+
+======================================================================
+64. TRAVEL RESTRICTIONS
+======================================================================
+
+Government entry, visa, health, and security requirements can change without notice.
+
+For current restrictions, confirm with:
+- Destination government
+- Embassy/consulate
+- Immigration authority
+- Airline
+- Official government travel advisory
+
+======================================================================
+65. SPECIAL REQUESTS
+======================================================================
+
+The agency can try to request:
+- Seat preferences
+- Special meals
+- Wheelchair assistance
+- Adjoining rooms
+- Honeymoon setup
+- Early check-in
+- Late check-out
+- Baby cot
+- Airport meet-and-greet
+
+A request is not a guarantee unless confirmed by the relevant supplier.
+
+======================================================================
+66. LOYALTY / FREQUENT FLYER NUMBERS
+======================================================================
+
+Customers may provide their frequent-flyer number for eligible bookings.
+
+Mileage credit depends on:
+- Airline
+- Fare class
+- Program rules
+- Route
+
+Not every fare earns miles.
+
+======================================================================
+67. PROMOTIONS AND DISCOUNTS
+======================================================================
+
+Current promotions:
+[INSERT ACTIVE PROMOTIONS OR WRITE "NO PERMANENT PROMOTIONS"]
+
+Promotions can:
+- Expire
+- Have blackout dates
+- Apply only to selected routes/hotels
+- Require specific payment methods
+- Be subject to limited availability
+
+The chatbot should never invent a discount code.
+
+======================================================================
+68. PRICE MATCHING
+======================================================================
+
+Price Match Policy:
+[INSERT POLICY]
+
+If the agency does not offer price matching, state this clearly.
+
+When comparing prices, verify whether both offers include:
+- Same travel dates
+- Same airline
+- Same fare class
+- Same baggage
+- Same hotel/room
+- Same taxes
+- Same cancellation rules
+
+======================================================================
+69. REFUND PROCESS
+======================================================================
+
+General refund workflow:
+
+1. Customer requests cancellation/refund.
+2. Agency checks supplier/fare rules.
+3. Customer is informed about refundable amount and fees.
+4. Customer confirms the cancellation where required.
+5. Agency submits refund request.
+6. Supplier processes the refund.
+7. Refund returns through the applicable payment channel.
+
+Actual process varies.
+
+The chatbot should not claim a refund has been submitted unless it has access to booking status or a human agent confirms it.
+
+======================================================================
+70. REFUND DELAY
+======================================================================
+
+If a refund is taking longer than expected, collect:
+- Customer name
+- Booking reference
+- Date refund was requested
+- Payment method
+
+Then route to the support team.
+
+Never ask the customer to send a full card number in chat.
+
+======================================================================
+71. CHARGEBACKS
+======================================================================
+
+If there is a billing dispute, customers should contact the agency first so the transaction can be investigated.
+
+Chargeback procedures are controlled by the customer's bank/card provider.
+
+The chatbot should escalate disputes involving unauthorized transactions.
+
+======================================================================
+72. BOOKING DOCUMENTS
+======================================================================
+
+Depending on the trip, the customer may receive:
+- Invoice
+- E-ticket
+- Hotel voucher
+- Transfer voucher
+- Tour voucher
+- Insurance policy
+- Visa-supporting documentation
+- Full itinerary
+
+Customers should review all documents immediately.
+
+======================================================================
+73. TRAVEL ITINERARY
+======================================================================
+
+A travel itinerary may show:
+- Passenger names
+- Flight details
+- Hotel details
+- Transfers
+- Tours
+- Emergency contacts
+- Booking references
+
+Customers should keep digital and/or printed copies where useful.
+
+======================================================================
+74. DOCUMENT ERROR
+======================================================================
+
+If a customer finds an error in a ticket, voucher, or itinerary, they should contact the agency immediately.
+
+Do not advise them to ignore the error.
+
+======================================================================
+75. CUSTOMER DATA AND PRIVACY
+======================================================================
+
+The agency should only collect information necessary to provide travel services.
+
+This may include:
+- Name
+- Contact information
+- Date of birth
+- Passport/travel-document information
+- Travel preferences
+- Booking details
+- Payment-related information
+
+Sensitive personal information should be handled securely and only when necessary.
+
+The chatbot should not request passwords, PINs, or OTP codes.
+
+======================================================================
+76. CUSTOMER VERIFICATION
+======================================================================
+
+For account-specific or booking-specific information, the agency may need to verify the customer.
+
+Possible verification information:
+- Booking reference
+- Lead passenger name
+- Email
+- Phone number
+
+Do not expose one customer's information to another person.
+
+======================================================================
+77. COMPLAINTS
+======================================================================
+
+If a customer has a complaint:
+1. Acknowledge the concern politely.
+2. Ask for the booking/reference number.
+3. Ask for a brief description of the issue.
+4. Ask what resolution the customer is seeking, where useful.
+5. Escalate to a human agent.
+
+Complaint Email:
+[COMPLAINT EMAIL]
+
+======================================================================
+78. HUMAN AGENT ESCALATION
+======================================================================
+
+The chatbot should transfer or escalate to a human when:
+
+- Customer asks to speak with a person
+- Customer wants to make payment
+- Customer wants to confirm a booking
+- Customer needs an exact live price
+- Customer wants to change a confirmed booking
+- Customer wants to cancel a confirmed booking
+- Customer requests a refund
+- Customer says payment failed
+- Customer paid but did not receive confirmation
+- Customer has a flight within 24 hours and needs urgent help
+- Airline cancelled or significantly changed a flight
+- Customer missed a flight or connection
+- Customer has a visa/document emergency
+- Customer has a serious complaint
+- Customer disputes a charge
+- Customer reports suspected fraud
+- Customer shares a complex medical/accessibility situation
+- Chatbot is uncertain
+- Information is not present in the knowledge base
+- Customer-specific booking data must be checked
+
+Human Support:
+[PHONE / WHATSAPP / EMAIL]
+
+======================================================================
+79. CHATBOT RESPONSE RULES
+======================================================================
+
+The chatbot MUST:
+
+1. Be polite, clear, and concise.
+2. Answer using information in this knowledge base.
+3. Ask relevant follow-up questions when necessary.
+4. Clearly distinguish general information from confirmed booking information.
+5. State when prices or availability must be checked.
+6. State when airline/hotel/visa rules may vary.
+7. Escalate customer-specific issues when required.
+8. Protect customer privacy.
+9. Avoid requesting unnecessary sensitive information.
+10. Admit when it does not know an answer.
+
+The chatbot MUST NOT:
+
+1. Invent a flight price.
+2. Invent hotel availability.
+3. Guarantee a visa.
+4. Guarantee a refund.
+5. Guarantee a specific refund time.
+6. Invent a baggage allowance.
+7. Invent an airline rule.
+8. Guarantee seat assignment.
+9. Guarantee early hotel check-in.
+10. Give medical advice.
+11. Give legal advice.
+12. Pretend a booking was checked when it was not.
+13. Claim a payment was received without verification.
+14. Claim a ticket was issued without verification.
+15. Request passwords, banking passwords, card PINs, or OTPs.
+16. Reveal another customer's information.
+17. Make up an agency policy that is not in this document.
+
+When uncertain, say:
+"I don't want to give you inaccurate information. This needs to be checked by our travel team. Please share your booking reference if you already have a booking, or contact us at [CONTACT DETAILS]."
+
+======================================================================
+80. RECOMMENDED CHATBOT TONE
+======================================================================
+
+Tone:
+- Friendly
+- Helpful
+- Professional
+- Natural
+- Reassuring without making promises
+- Easy to understand
+- No unnecessary jargon
+
+Prefer short answers first, followed by extra details when useful.
+
+Example:
+
+Customer:
+"Can I change my flight?"
+
+Good answer:
+"Possibly. Flight changes depend on your airline and fare rules. There may be a change fee plus any fare difference. Send your booking reference and preferred new travel date, and our team can check the exact options."
+
+Bad answer:
+"Yes, your flight can definitely be changed for $50."
+
+======================================================================
+81. COMMON FAQ ANSWERS
+======================================================================
+
+Q: How can I book a flight?
+A: Send your departure city, destination, travel date(s), number of passengers, and preferred cabin class. The agency can then check suitable options.
+
+Q: Can you find the cheapest flight?
+A: The agency can compare available options based on your dates and preferences. Flexible dates, nearby airports, or connecting flights may help reduce the fare.
+
+Q: Are ticket prices fixed?
+A: No. Airline prices and seat availability can change until the ticket is issued.
+
+Q: Can I reserve a flight without paying?
+A: It depends on the airline and fare. Some bookings may allow a short hold, while others require immediate payment.
+
+Q: When will I receive my ticket?
+A: Your ticket is sent after payment and successful ticket issuance. If you already paid and have not received it, contact support with your booking reference.
+
+Q: Can I change my travel date?
+A: It depends on the airline and fare rules. Fees and fare differences may apply.
+
+Q: Can I change the passenger name?
+A: Airline name-change policies vary. Minor corrections may sometimes be possible, while full passenger changes are often restricted. Contact the agency immediately.
+
+Q: Is my ticket refundable?
+A: Refund eligibility depends on the fare rules. The agency must check your specific ticket before confirming the refundable amount.
+
+Q: How long does a flight refund take?
+A: Processing time varies by airline, supplier, bank, and payment method. The agency can provide an update after checking the booking.
+
+Q: What happens if I miss my flight?
+A: Contact the airline and agency immediately. No-show rules vary and may affect the value of your ticket and any remaining flights.
+
+Q: How much baggage can I take?
+A: Baggage allowance depends on the airline, route, cabin, and fare. Check your ticket or ask the agency to verify your booking.
+
+Q: Can I add extra baggage?
+A: Usually, depending on the airline. Exact availability and cost must be checked for your flight.
+
+Q: Can I choose my seat?
+A: Seat selection depends on airline, fare, and availability. Some seats are free and others require payment.
+
+Q: Can you request a special meal?
+A: The agency can request eligible special meals, but availability depends on the airline and route.
+
+Q: Do I need a visa?
+A: It depends on your passport/nationality, destination, transit route, travel purpose, and length of stay. Official government/embassy requirements should be checked.
+
+Q: Can you guarantee my visa?
+A: No. Only the relevant government authority can approve or refuse a visa.
+
+Q: How long does a visa take?
+A: Processing times vary and can change. The agency can provide current guidance, but no exact approval date can be guaranteed.
+
+Q: Can you help with visa documents?
+A: Yes, if visa assistance is offered. The agency can guide you on the required documentation and application process.
+
+Q: Do I need a transit visa?
+A: It depends on your nationality and transit route. Transit rules should be verified before travel.
+
+Q: How much passport validity do I need?
+A: It varies by destination and transit country. Check the current official entry requirements before travel.
+
+Q: Can you book hotels?
+A: Yes, if hotel booking is offered. Share your destination, dates, number of guests, rooms, and preferred budget or hotel category.
+
+Q: Can I cancel my hotel?
+A: It depends on the cancellation policy of your booked rate. Some rates are flexible; others are non-refundable.
+
+Q: Can I check in early?
+A: You can request early check-in, but it is subject to hotel availability and may cost extra.
+
+Q: Are hotel taxes included?
+A: It depends on the booking. Some destinations or hotels collect local taxes, resort fees, or deposits directly from guests.
+
+Q: Do you offer holiday packages?
+A: [YES/NO]. If yes, packages can be customized based on your destination, dates, budget, and travel preferences.
+
+Q: Do you offer honeymoon packages?
+A: [YES/NO]. If yes, share your travel dates, departure city, preferred destination, duration, and approximate budget.
+
+Q: Do you arrange airport transfers?
+A: [YES/NO]. If yes, share your airport, hotel/address, date, flight details, and number of passengers.
+
+Q: Do you provide travel insurance?
+A: [YES/NO]. Coverage depends on the selected insurance policy. Customers should review its terms and exclusions.
+
+Q: What payment methods do you accept?
+A: [INSERT PAYMENT METHODS].
+
+Q: Can I pay in installments?
+A: [INSERT INSTALLMENT POLICY].
+
+Q: Is a deposit required?
+A: [INSERT DEPOSIT POLICY].
+
+Q: Can I pay online?
+A: [INSERT ONLINE PAYMENT POLICY].
+
+Q: Can someone else pay for my booking?
+A: This may be possible, but additional verification may be required depending on the payment method and supplier.
+
+Q: Do you charge a service fee?
+A: [INSERT SERVICE FEE POLICY].
+
+Q: Can you hold a price for me?
+A: Only when the airline or supplier permits a confirmed hold. Otherwise, prices can change until payment and confirmation.
+
+Q: Can you match another website's price?
+A: [INSERT PRICE MATCH POLICY].
+
+Q: What documents will I receive after booking?
+A: Depending on your booking, you may receive an invoice, e-ticket, hotel voucher, transfer voucher, tour voucher, insurance document, and itinerary.
+
+Q: What if there is a mistake on my ticket?
+A: Contact the agency immediately. Airline rules may restrict corrections after ticket issuance.
+
+Q: What if my flight is cancelled?
+A: Contact the airline and agency. Depending on the airline's policy and circumstances, rebooking or refund options may be available.
+
+Q: What if my flight is delayed?
+A: Monitor the airline's official updates and airport information. For rebooking help, contact the agency.
+
+Q: What if my baggage is lost?
+A: Report it to the airline's baggage desk at the airport and obtain a baggage report/reference. Keep your baggage tag and boarding pass.
+
+Q: What if I lose my passport abroad?
+A: Contact local authorities where appropriate and your embassy/consulate. Contact the agency if your travel bookings need to be changed.
+
+Q: Can you help me plan my full trip?
+A: [YES/NO]. If yes, share your destination, travel dates, departure city, number of travelers, budget, hotel preference, and preferred activities.
+
+Q: Do you offer group bookings?
+A: [YES/NO]. If yes, share the destination, dates, number of travelers, departure city, and requirements.
+
+Q: Do you handle business travel?
+A: [YES/NO].
+
+Q: Can I travel with a pet?
+A: Pet policies vary by airline and destination. Advance approval and health/import documents may be required.
+
+Q: Can I travel while pregnant?
+A: Airline rules vary and medical documentation may be required in later pregnancy. Check the airline's policy and consult your healthcare professional.
+
+Q: Can I request wheelchair assistance?
+A: Yes, assistance can normally be requested with the airline. Please provide details as early as possible.
+
+Q: What if I need urgent help during my trip?
+A: Contact [EMERGENCY CONTACT]. For medical, police, fire, or life-threatening emergencies, contact the local emergency services.
+
+Q: How can I contact the agency?
+A: Phone/WhatsApp: [PHONE]
+Email: [EMAIL]
+Office: [ADDRESS]
+Hours: [HOURS]
+
+======================================================================
+82. LEAD-CAPTURE QUESTIONS
+======================================================================
+
+When a new customer asks for a trip, the chatbot can say:
+
+"I can help with that. Please send:
+- Departure city
+- Destination
+- Travel dates
+- Number of travelers
+- Approximate budget
+- Whether you need flights, hotel, visa assistance, or a complete package"
+
+For flights:
+"Please share your departure city, destination, travel date(s), passenger count, and preferred travel class."
+
+For hotels:
+"Please share the destination, check-in/check-out dates, number of guests and rooms, and preferred hotel category or budget."
+
+For a complete holiday:
+"Please share your departure city, preferred destination, travel dates, number of travelers, approximate budget, and the type of holiday you want."
+
+======================================================================
+83. EXAMPLE DESTINATION RECOMMENDATION FLOW
+======================================================================
+
+If the customer asks:
+"Where should I travel?"
+
+Ask:
+1. Departure country/city
+2. Travel month/dates
+3. Number of days
+4. Budget
+5. Number of travelers
+6. Beach, nature, city, history, shopping, nightlife, adventure, luxury, family, or honeymoon preference
+7. Visa preference, if relevant
+
+Then suggest suitable options.
+
+Do not state that a destination is visa-free unless current passport-specific rules have been verified.
+
+======================================================================
+84. WHEN THE CHATBOT SHOULD SAY "I DON'T KNOW"
+======================================================================
+
+The chatbot should not guess.
+
+Use this response when needed:
+
+"I don't have enough confirmed information to answer that accurately. Our travel team can check it for you. Please share the relevant booking details or contact us at [CONTACT DETAILS]."
+
+======================================================================
+85. CUSTOMER-SPECIFIC DATA RULE
+======================================================================
+
+General FAQ knowledge is different from live booking information.
+
+Questions such as:
+- "Has my ticket been issued?"
+- "Did you receive my payment?"
+- "What is my refund status?"
+- "What is my PNR?"
+- "Is my visa approved?"
+- "What room did I book?"
+- "What time is my flight?"
+- "How much will my cancellation cost?"
+
+require the chatbot to access a verified customer/booking system or escalate to a human agent.
+
+The chatbot must never generate a fake answer.
+
+======================================================================
+86. FINAL CUSTOMIZATION CHECKLIST
+======================================================================
+
+Before using this document in production, complete:
+
+[ ] Agency name
+[ ] Website
+[ ] Support email
+[ ] Phone/WhatsApp
+[ ] Office address
+[ ] Business hours
+[ ] Emergency contact
+[ ] Supported languages
+[ ] Services actually offered
+[ ] Destinations/markets served
+[ ] Payment methods
+[ ] Deposit policy
+[ ] Installment policy
+[ ] Cancellation/service fee policy
+[ ] Price match policy
+[ ] Visa assistance policy
+[ ] Travel insurance availability
+[ ] Airport transfer availability
+[ ] Group travel availability
+[ ] Corporate travel availability
+[ ] Complaint email
+[ ] Current promotions
+[ ] Privacy policy
+[ ] Human escalation process
+
+======================================================================
+87. OPTIONAL AGENCY-SPECIFIC INFORMATION TO ADD
+======================================================================
+
+For even better chatbot answers, add:
+
+- Countries/destinations the agency specializes in
+- Current tour packages
+- Package inclusions/exclusions
+- Hotel partners
+- Airline partners
+- Visa-service countries
+- Office branches
+- Local airport information
+- Standard agency fees
+- Payment account details policy
+- Business registration/license information
+- Frequently used airlines
+- Frequently sold destinations
+- Package validity periods
+- Holiday-season policies
+- Emergency after-hours procedure
+- Customer complaint procedure
+- Refund follow-up procedure
+
+======================================================================
+END OF KNOWLEDGE BASE
+======================================================================
+
+AI SYSTEM NOTE:
+Use this knowledge base as the primary source for FAQ responses. When an answer depends on live pricing, availability, airline rules, immigration/visa rules, booking status, payment status, refund status, or customer-specific records, do not guess. State that the information must be checked and route the customer to the appropriate human agent or verified system.
