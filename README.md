@@ -1,82 +1,136 @@
 # Wayfarer Travel Desk FAQ Chatbot
 
-A small travel-agency customer support project built with plain HTML, CSS, vanilla JavaScript and Python. Business-specific questions are grounded in the local JSON FAQ database; general questions can use Google Gemini. If Gemini is unavailable, the backend falls back to NLTK + TF-IDF + cosine similarity for travel-desk questions.
+A simple travel-agency customer support chatbot designed to answer frequently asked questions about **Wayfarer Travel Desk**.
 
-## Stack
+The chatbot uses a local FAQ knowledge base for business-specific questions and can use **Google Gemini** for general questions. If Gemini is unavailable, the system falls back to **NLTK + TF-IDF + cosine similarity** to provide relevant travel-desk answers.
 
-- HTML, CSS and vanilla JavaScript
-- Python `BaseHTTPRequestHandler`
-- NLTK tokenizer + Snowball stemmer
-- scikit-learn TF-IDF + cosine similarity
-- JSON FAQ database
-- Google Gemini API, server-side only
-- Vercel Python runtime
+## 🚀 Live Demo Vercel
 
-## Gemini models
+Try the chatbot here:
 
-The backend uses:
+👉 **[Wayfarer Travel Desk FAQ Chatbot](https://code-alpha-faq-chatbot-six.vercel.app/)**
 
-1. `gemini-3.5-flash-lite` — primary
-2. `gemini-3.1-flash-lite` — fallback
+## ✨ Features
 
-The model IDs are kept in `lib/gemini_client.py` so they are easy to update later.
+* Interactive customer support chat interface
+* Answers travel-agency FAQ questions
+* Business-specific answers grounded in a local JSON FAQ database
+* Google Gemini integration for general questions
+* Automatic fallback using TF-IDF and cosine similarity
+* NLTK-based text processing
+* Clean and simple chat interface
+* Real-time question and answer interaction
+* Secure server-side Gemini API key handling
+* Vercel deployment support
 
-## Security
+## 🖥️ Interface
 
-`GEMINI_API_KEY` is read only by the Python backend. It is sent to Google in the `x-goog-api-key` request header and is never embedded in HTML, JavaScript, URLs, JSON responses or logs.
+The chatbot provides a simple customer-support style interface:
 
-Never commit a real `.env` file. `.env.example` contains only the required variable name and placeholder.
+* **Header:** Displays the "Travel support" title
+* **Welcome Message:** Greets the customer when they open the chatbot
+* **Chat Area:** Shows user questions and chatbot responses
+* **Input Box:** Allows users to type their travel-related questions
+* **Send Button:** Submits the question to the chatbot
+* **Scrollable Conversation:** Allows users to view previous messages
 
-## Local setup
+## 🛠️ Technology Stack
 
-Python 3.14 is configured because it is the newest Python version currently supported by Vercel's Python runtime.
+* **HTML5**
+* **CSS3**
+* **Vanilla JavaScript**
+* **Python**
+* **Python `BaseHTTPRequestHandler`**
+* **NLTK**
+* **scikit-learn**
+* **JSON**
+* **Google Gemini API**
+* **Vercel Python Runtime**
 
-```bash
-python -m venv .venv
+## 🤖 Gemini Models
+
+The backend uses two Gemini models:
+
+1. `gemini-3.5-flash-lite` — Primary model
+2. `gemini-3.1-flash-lite` — Fallback model
+
+The model IDs are stored in `lib/gemini_client.py`, making them easy to update when needed.
+
+## 🔐 Security
+
+The Gemini API key is handled securely on the server side.
+
+* `GEMINI_API_KEY` is accessed only by the Python backend
+* The key is sent to Google through the `x-goog-api-key` request header
+* The API key is never included in HTML, JavaScript, URLs, JSON responses, or logs
+* Real `.env` files should never be committed to GitHub
+* `.env.example` contains only the required variable name and a placeholder
+
+## 🧠 How the Chatbot Works
+
+1. The user's question is received by the backend.
+2. The FAQ engine compares the question against the local FAQ database.
+3. TF-IDF and cosine similarity are used to find the most relevant FAQ records.
+4. For business-specific questions, the relevant FAQ information is provided to Gemini as trusted context.
+5. Gemini is instructed not to invent business-specific information such as prices, policies, opening hours, contact details, or booking status.
+6. General questions can be answered by Gemini without business-specific context.
+7. If Gemini is unavailable, the system falls back to the most relevant local FAQ answer.
+
+### Wayfarer Travel Desk
+
+**Address:**
+214 Harbor Avenue, Suite 3B, Portland, ME 04101, USA
+
+**Phone:**
++1 (207) 555-0148
+
+**Email:**
+[help@wayfarertraveldesk.example](mailto:help@wayfarertraveldesk.example)
+
+**Opening Hours:**
+
+* Monday–Friday: 9:00 AM–6:00 PM ET
+* Saturday: 10:00 AM–3:00 PM ET
+* Sunday: Closed
+
+## 📂 Project Structure
+
+```text
+Wayfarer-Travel-Desk/
+│
+├── data/
+│   ├── faqs.json
+│   └── agency_faqs.json
+│
+├── lib/
+│   └── gemini_client.py
+│
+├── tests/
+│
+├── index.html
+├── styles.css
+├── script.js
+├── dev_server.py
+├── validate_project.py
+├── requirements.txt
+├── .env.example
+└── README.md
 ```
 
-Activate the environment, then install dependencies:
+## 📌 API Route
 
-```bash
-pip install -r requirements.txt
-```
+The chatbot uses the following backend routes:
 
-Set your key locally without committing it:
+| Route         | Method | Purpose                         |
+| ------------- | ------ | ------------------------------- |
+| `/`           | GET    | Chat interface                  |
+| `/index.html` | GET    | Chat interface                  |
+| `/styles.css` | GET    | Frontend styles                 |
+| `/script.js`  | GET    | Frontend JavaScript             |
+| `/api/chat`   | GET    | API health status               |
+| `/api/chat`   | POST   | Sends a question to the chatbot |
 
-macOS/Linux:
-
-```bash
-export GEMINI_API_KEY="your_key_here"
-```
-
-PowerShell:
-
-```powershell
-$env:GEMINI_API_KEY="your_key_here"
-```
-
-Start the project:
-
-```bash
-python dev_server.py
-```
-
-Open `http://127.0.0.1:8000`.
-
-## Routes
-
-| Route | Method | Purpose |
-|---|---|---|
-| `/` | GET | Chat UI |
-| `/index.html` | GET | Chat UI |
-| `/styles.css` | GET | Styles |
-| `/script.js` | GET | Frontend JavaScript |
-| `/api/chat` | GET | Health status |
-| `/api/chat` | POST | Chat question |
-
-The Vercel rewrites attach an internal `asset` marker when routing UI assets through the Python handler. This prevents the root URL from accidentally returning `/api/chat` health JSON.
-
-## Chat request
+## 💬 Example Request
 
 ```json
 {
@@ -84,44 +138,23 @@ The Vercel rewrites attach an internal `asset` marker when routing UI assets thr
 }
 ```
 
-## How answers are selected
+## 🎯 Project Purpose
 
-1. The FAQ engine ranks the local JSON records with TF-IDF and cosine similarity.
-2. A business-specific question sends the most relevant FAQ records to Gemini as trusted context.
-3. Gemini is explicitly instructed not to invent agency policies, fees, contact information, business hours, booking status or other business-specific facts.
-4. A general non-business question can be answered by Gemini without business context.
-5. If Gemini fails, the closest local FAQ answer is returned for business/travel-desk questions.
+This project was created as part of the **CodeAlpha Internship** to demonstrate practical skills in:
 
-## FAQ database
+* AI-powered chatbot development
+* Natural Language Processing
+* FAQ-based information retrieval
+* TF-IDF and cosine similarity
+* Google Gemini API integration
+* Python backend development
+* Frontend web development
+* Secure API key management
+* Vercel deployment
 
-`data/faqs.json` preserves the original travel knowledge. `data/agency_faqs.json` adds the consistent fictional Wayfarer Travel Desk profile, resolves placeholders at runtime, adds paraphrases, and supplies office hours, weekend/holiday guidance, payments and business policies.
+## 👩‍💻 Author
 
-The fictional business details are:
+**Shanzay Kamran**
 
-- Wayfarer Travel Desk
-- 214 Harbor Avenue, Suite 3B, Portland, ME 04101, USA
-- +1 (207) 555-0148
-- help@wayfarertraveldesk.example
-- Monday–Friday 9:00 AM–6:00 PM ET
-- Saturday 10:00 AM–3:00 PM ET
-- Sunday closed
+Artificial Intelligence Student 
 
-## Validate before deployment
-
-```bash
-python validate_project.py
-python -m unittest discover -s tests -v
-```
-
-The validation script checks Python syntax, TOML, JSON, duplicate FAQ IDs/questions, route files, client-side secret exposure and the expected `.env.example` content.
-
-## Deploy to Vercel
-
-1. Push this repository to GitHub.
-2. Import the repository in Vercel.
-3. In **Project Settings → Environment Variables**, add `GEMINI_API_KEY` with your Gemini API key.
-4. Deploy the `main` branch.
-5. Open `/api/chat` and confirm `"gemini_configured": true`.
-6. Open `/` and confirm the chat UI loads.
-
-No key is required in GitHub.
