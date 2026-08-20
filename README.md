@@ -4,7 +4,7 @@ A simple travel-agency customer support chatbot designed to answer frequently as
 
 The chatbot uses a local FAQ knowledge base for business-specific questions and can use **Google Gemini** for general questions. If Gemini is unavailable, the system falls back to **NLTK + TF-IDF + cosine similarity** to provide relevant travel-desk answers.
 
-## 🚀 Live Demo Vercel
+## 🚀 Live Demo 
 
 Try the chatbot here:
 
